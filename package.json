@@ -1,0 +1,49 @@
+{
+  "name": "atteguard",
+  "version": "0.2.0",
+  "description": "Shared trust-decision primitives (path containment, secret scanning, argv allowlisting, authority-claim conformance, signature verification, diagnostic-event validation) for the forest tool ecosystem.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/attebury/atteguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/attebury/atteguard/issues"
+  },
+  "homepage": "https://github.com/attebury/atteguard#readme",
+  "keywords": [
+    "security",
+    "authority",
+    "path-safety",
+    "secret-scanning"
+  ],
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "llms.txt"
+  ],
+  "exports": {
+    "./path-safety": "./src/path-safety/index.js",
+    "./text-safety": "./src/text-safety/index.js",
+    "./command-safety": "./src/command-safety/index.js",
+    "./signing": "./src/signing/index.js",
+    "./authority": "./src/authority/index.js",
+    "./telemetry": "./src/telemetry/index.js",
+    "./git-safety": "./src/git-safety/index.js",
+    "./cli-safety": "./src/cli-safety/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke:installed-package": "node scripts/smoke-check-installed-package.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "acorn": "^8.17.0",
+    "acorn-walk": "^8.3.5"
+  }
+}
