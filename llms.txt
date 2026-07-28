@@ -1,0 +1,18 @@
+# Atteguard
+
+> Atteguard is a shared library of trust-decision primitives (path containment, secret scanning, argv allowlisting, authority-claim conformance, signature verification, diagnostic-event validation) for the forest tool ecosystem.
+
+Atteguard is not a CLI, a workflow orchestrator, or a proof/evidence system. It does not grant merge, release, or workflow authority. Consuming repositories own correctly wiring each primitive into their own trust decisions; atteguard provides the primitive, not proof of its use.
+
+## Start Here
+
+- [README](https://raw.githubusercontent.com/attebury/atteguard/main/README.md): Install and module overview.
+
+## Source
+
+- [Path safety](https://raw.githubusercontent.com/attebury/atteguard/main/src/path-safety/index.js): Symlink-escape-resistant path containment checks.
+
+## Release
+
+- [Security policy](https://raw.githubusercontent.com/attebury/atteguard/main/SECURITY.md): Supported security surface and reporting path.
+- [Package metadata](https://raw.githubusercontent.com/attebury/atteguard/main/package.json): Runtime package metadata, npm package allowlist, and test scripts.
